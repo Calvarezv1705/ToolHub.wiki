@@ -22,6 +22,8 @@ En resumen, la ferretería no cuenta con un sistema centralizado que permita ges
 
 Desarrollar una aplicación web completa que permita a una ferretería gestionar su inventario y sus ventas de manera automatizada, proporcionando un sistema centralizado donde los dueños puedan registrar, actualizar y controlar los productos disponibles, mientras el sistema descuenta unidades automáticamente con cada venta. De esta manera se garantiza un manejo eficiente, preciso y accesible del inventario en tiempo real.
 
+---
+
 - 2.3 Objetivos Específicos
 
 1. Permitir el registro, edición y eliminación de productos del inventario mediante una interfaz sencilla e intuitiva.
@@ -39,6 +41,8 @@ Desarrollar una aplicación web completa que permita a una ferretería gestionar
 7. Permitir acceso seguro al sistema, gestionando roles como administrador y empleado.
 
 8. Proveer una experiencia fluida en cualquier dispositivo, asegurando que el sistema sea accesible desde computadores o tablets.
+
+---
 
 - 2.4 Requisitos Funcionales
 
@@ -65,6 +69,8 @@ RF20. El sistema debe permitir exportar el historial de ventas en formato PDF o 
 RF21. El sistema debe permitir visualizar la información del inventario en tiempo real sin recargar la página.
 RF22. El sistema debe manejar errores y mostrar mensajes comprensibles para el usuario.
 
+---
+
 - 2.5 Requisitos No Funcionales
 
 RNF01. Rendimiento: El sistema debe cargar y mostrar la información del inventario en menos de 2 segundos bajo condiciones normales de uso.
@@ -76,6 +82,8 @@ RNF03. Seguridad: El sistema debe proteger las credenciales de los usuarios medi
 RNF04. Escalabilidad: El sistema debe permitir el crecimiento del número de productos, usuarios y ventas sin afectar significativamente el rendimiento.
 
 RNF05. Usabilidad: La interfaz debe ser intuitiva, fácil de navegar y accesible para usuarios sin experiencia técnica.
+
+---
 
 - 2.6 Usuarios y Roles
 
@@ -102,6 +110,8 @@ Iniciar sesión.
 - Registrar ventas.
 - Ver alertas de inventario bajo.
 - Registrar entradas de productos (si está permitido por el administrador).
+
+---
 
 - 2.7 Historias de Usuario
 
@@ -135,7 +145,85 @@ HU14: Como usuario, quiero cerrar sesión para proteger mi cuenta.
 
 HU15: Como administrador, quiero ver estadísticas del inventario para tomar decisiones de compra y reposición.
 
+---
+
 - 2.8 Criterios de Aceptación
+
+CA01 — Registrar productos
+- El sistema debe permitir ingresar nombre, cantidad y precio.
+- El sistema debe guardar el producto en la base de datos.
+- El sistema debe mostrar mensaje de confirmación.
+
+CA02 — Editar productos
+- El sistema debe mostrar los datos actuales del producto.
+- El usuario debe poder modificar cualquier campo permitido.
+- La actualización debe reflejarse en la lista de productos.
+
+CA03 — Eliminar productos
+- El sistema debe solicitar confirmación antes de eliminar.
+- El producto debe desaparecer de la vista y de la base de datos.
+
+CA04 — Ver inventario
+- El inventario debe mostrar todos los productos.
+- Debe incluir nombre, cantidad y precio.
+- Debe actualizarse automáticamente tras ventas o ediciones.
+
+CA05 — Buscar productos
+- La búsqueda debe funcionar por coincidencias parciales del nombre.
+- Debe mostrar resultados en tiempo real o al presionar buscar.
+
+CA06 — Filtrar productos
+- El usuario debe poder filtrar por: disponible, agotado, bajo stock.
+- La lista debe actualizarse según el filtro elegido.
+
+CA07 — Registrar venta
+- El sistema debe permitir seleccionar uno o varios productos.
+- Debe validar cantidades disponibles.
+- Debe generar una venta con fecha, total y detalles.
+
+CA08 — Calcular total de la venta
+- El sistema debe sumar automáticamente los subtotales.
+- Debe actualizar el total si el usuario modifica cantidades.
+
+CA09 — Descontar stock
+- La cantidad de cada producto debe disminuir según lo vendido.
+- No debe permitir ventas mayores al stock disponible.
+
+CA10 — Historial de ventas
+- Debe mostrar fecha, productos vendidos, cantidades y total.
+- Debe permitir consultar ventas anteriores.
+
+CA11 — Detalles de venta
+- El sistema debe mostrar los productos incluidos en la venta.
+- Debe incluir precios unitarios y totales.
+
+CA12 — Alertas de inventario bajo
+- Debe mostrarse una alerta si la cantidad ≤ umbral definido.
+- Debe actualizarse automáticamente tras ventas o entradas.
+
+CA13 — Registrar entrada de productos
+- El usuario debe poder agregar nuevas unidades.
+- El stock debe actualizarse inmediatamente.
+
+CA14 — Autenticación
+- El sistema debe validar usuario y contraseña.
+- No debe permitir acceso sin credenciales válidas.
+
+CA15 — Roles
+- Los usuarios con rol empleado deben tener acceso limitado.
+- Los administradores deben acceder a toda la funcionalidad.
+
+CA16 — Gestión de usuarios
+- El sistema debe permitir crear, editar y eliminar usuarios.
+- Debe mostrar confirmaciones después de cada acción.
+
+CA17 — Cerrar sesión
+- El sistema debe eliminar la sesión del usuario.
+- Debe redirigir a la pantalla de inicio de sesión.
+
+CA18 — Estadísticas
+- Debe mostrar ventas totales, productos más vendidos y productos agotados.
+- Los datos deben actualizarse en tiempo real.
 
 ## 3. Diseño del Sistema
 - 3.1 Casos de Uso
