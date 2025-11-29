@@ -1,6 +1,6 @@
 
 
-## FASE 1 — Análisis (ANTES de programar)
+## FASE 1 — Análisis
 
 ###1. Definir el problema
 - [ ] ¿Cuál es la necesidad?
