@@ -47,26 +47,47 @@ Desarrollar una aplicación web completa que permita a una ferretería gestionar
 - 2.4 Requisitos Funcionales
 
 RF01. El sistema debe permitir registrar nuevos productos en el inventario.
+
 RF02. El sistema debe permitir editar la información de un producto existente.
+
 RF03. El sistema debe permitir eliminar un producto del inventario.
+
 RF04. El sistema debe mostrar la lista completa de productos con sus cantidades actuales.
+
 RF05. El sistema debe permitir buscar productos por nombre o categoría.
+
 RF06. El sistema debe permitir filtrar productos por estado (disponible, agotado, bajo stock).
+
 RF07. El sistema debe registrar cada venta realizada en el sistema.
+
 RF08. El sistema debe calcular automáticamente el total de cada venta.
+
 RF09. El sistema debe descontar del inventario la cantidad vendida de cada producto.
+
 RF10. El sistema debe validar que la cantidad solicitada no supere la cantidad disponible.
+
 RF11. El sistema debe generar un historial de ventas accesible desde el panel administrativo.
+
 RF12. El sistema debe permitir consultar los detalles de una venta específica.
+
 RF13. El sistema debe mostrar alertas de productos con inventario bajo.
+
 RF14. El sistema debe permitir registrar la entrada de nuevas unidades a un producto existente.
+
 RF15. El sistema debe permitir autenticación de usuarios mediante credenciales.
+
 RF16. El sistema debe restringir el acceso a funcionalidades de administración según el rol del usuario.
+
 RF17. El sistema debe permitir crear, editar y eliminar usuarios del sistema (solo administrador).
+
 RF18. El sistema debe permitir que el usuario cierre sesión de forma segura.
+
 RF19. El sistema debe mostrar estadísticas básicas del inventario (top productos vendidos, productos agotados, ventas totales).
+
 RF20. El sistema debe permitir exportar el historial de ventas en formato PDF o Excel.
+
 RF21. El sistema debe permitir visualizar la información del inventario en tiempo real sin recargar la página.
+
 RF22. El sistema debe manejar errores y mostrar mensajes comprensibles para el usuario.
 
 ---
