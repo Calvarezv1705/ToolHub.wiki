@@ -1,4 +1,4 @@
-# 🛠️ ToolHub
+🛠️ ToolHub
 
 1. Información General del Proyecto
 
