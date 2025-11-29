@@ -1,6 +1,6 @@
 🛠️ ToolHub
 
-1. Información General del Proyecto
+## 1. Información General del Proyecto
 
 ## 2. Análisis del Problema y Requisitos
 - 2.1 Descripción del Problema.
