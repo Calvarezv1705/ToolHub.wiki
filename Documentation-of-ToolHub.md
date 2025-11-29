@@ -13,6 +13,7 @@ Las ferreterías tradicionales suelen llevar el control de inventario de forma m
 - Problemas durante las ventas: Al no descontarse automáticamente, pueden vender productos que ya no están disponibles.
 - Falta de trazabilidad: No existen registros organizados sobre qué se vendió, cuándo y en qué cantidad.
 - Dificultad para tomar decisiones: Sin estadísticas sobre ventas o inventario, es difícil planear compras y prevenir pérdidas.
+
 En resumen, la ferretería no cuenta con un sistema centralizado que permita gestionar inventario y ventas de forma automática, precisa y accesible.
 
 ---
