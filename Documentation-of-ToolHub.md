@@ -3,7 +3,8 @@
 1. Información General del Proyecto
 
 ## 2. Análisis del Problema y Requisitos
-- 2.1 Descripción del Problema
+- 2.1 Descripción del Problema.
+
 Las ferreterías tradicionales suelen llevar el control de inventario de forma manual, utilizando cuadernos, hojas de cálculo o incluso registros informales. Este proceso presenta múltiples problemas:
 
 - Falta de precisión: La actualización manual aumenta el riesgo de errores humanos, productos mal contados o información desactualizada.
