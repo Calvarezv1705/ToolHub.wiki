@@ -2,7 +2,7 @@
 
 ## FASE 1 — Análisis
 
-###1. Definir el problema
+1. Definir el problema
 - ¿Cuál es la necesidad?
 - ¿A quién afecta?
 - ¿Por qué es importante resolverlo?
