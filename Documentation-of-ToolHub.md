@@ -3,28 +3,28 @@
 ## FASE 1 — Análisis
 
 ###1. Definir el problema
--¿Cuál es la necesidad?
--¿A quién afecta?
--¿Por qué es importante resolverlo?
+- ¿Cuál es la necesidad?
+- ¿A quién afecta?
+- ¿Por qué es importante resolverlo?
 
 ###2. Definir objetivos
--Objetivo general redactado
--3–6 objetivos específicos
+- Objetivo general redactado
+- 3–6 objetivos específicos
 
 ###3. Identificar usuarios y roles
--Usuarios finales identificados
--Administradores identificados
--Roles y permisos definidos
+- Usuarios finales identificados
+- Administradores identificados
+- Roles y permisos definidos
 
 ###4. Requisitos del sistema
 ####✔ Funcionales
--Lista completa de RF
+- Lista completa de RF
 
 ####✔ No funcionales
--Seguridad
--Rendimiento
--Escalabilidad
--Disponibilidad
+- Seguridad
+- Rendimiento
+- Escalabilidad
+- Disponibilidad
 
 ---
 
