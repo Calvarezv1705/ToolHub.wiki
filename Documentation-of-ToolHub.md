@@ -1,6 +1,6 @@
 
 
-##FASE 1 — Análisis (ANTES de programar)
+## FASE 1 — Análisis (ANTES de programar)
 
 ###1. Definir el problema
 - [ ] ¿Cuál es la necesidad?
@@ -17,10 +17,10 @@
 - [ ] Roles y permisos definidos
 
 ###4. Requisitos del sistema
-#### ✔ Funcionales
+####✔ Funcionales
 - [ ] Lista completa de RF
 
-#### ✔ No funcionales
+####✔ No funcionales
 - [ ] Seguridad
 - [ ] Rendimiento
 - [ ] Escalabilidad
@@ -28,7 +28,7 @@
 
 ---
 
-##FASE 2 — Diseño
+## FASE 2 — Diseño
 
 ###5. Arquitectura
 - [ ] Patrón definido (MVC / Capas / Clean Architecture / API REST)
@@ -49,7 +49,7 @@
 
 ---
 
-##FASE 3 — Preparación del entorno
+## FASE 3 — Preparación del entorno
 
 ###8. Crear repositorio
 - [ ] Repositorio creado (GitHub / GitLab / Bitbucket)
@@ -68,7 +68,7 @@
 
 ---
 
-##FASE 4 — Desarrollo
+## FASE 4 — Desarrollo
 
 ###11. Base de datos
 - [ ] Modelado final aprobado
@@ -97,7 +97,7 @@
 
 ---
 
-##FASE 5 — Integración y despliegue
+## FASE 5 — Integración y despliegue
 
 ###15. Integración frontend + backend
 - [ ] Frontend conectado a la API
@@ -117,7 +117,7 @@
 
 ---
 
-##FASE 6 — Mantenimiento y mejora
+## FASE 6 — Mantenimiento y mejora
 
 ###18. Documentación
 - [ ] Endpoints documentados
