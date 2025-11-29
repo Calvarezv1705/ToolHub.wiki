@@ -18,10 +18,10 @@
 
 4. Requisitos del sistema
 
-✔ Funcionales
+Funcionales
 - Lista completa de RF
 
-✔ No funcionales
+No funcionales
 - Seguridad
 - Rendimiento
 - Escalabilidad
