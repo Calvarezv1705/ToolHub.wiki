@@ -17,6 +17,7 @@
 - Roles y permisos definidos
 
 4. Requisitos del sistema
+
 ✔ Funcionales
 - Lista completa de RF
 
