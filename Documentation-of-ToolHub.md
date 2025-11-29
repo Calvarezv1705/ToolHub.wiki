@@ -3,7 +3,7 @@
 1. Información General del Proyecto
 
 ## 2. Análisis del Problema y Requisitos
-2.1 Descripción del Problema
+-2.1 Descripción del Problema
 2.2 Objetivo General
 2.3 Objetivos Específicos
 2.4 Requisitos Funcionales
