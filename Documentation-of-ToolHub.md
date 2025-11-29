@@ -4,6 +4,21 @@
 
 ## 2. Análisis del Problema y Requisitos
 - 2.1 Descripción del Problema
+Las ferreterías tradicionales suelen llevar el control de inventario de forma manual, utilizando cuadernos, hojas de cálculo o incluso registros informales. Este proceso presenta múltiples problemas:
+
+Falta de precisión: La actualización manual aumenta el riesgo de errores humanos, productos mal contados o información desactualizada.
+
+Pérdida de tiempo: El dueño o los empleados deben dedicar tiempo valioso a revisar existencias, hacer cálculos o actualizar listas.
+
+Desconocimiento del stock real: No se sabe con exactitud qué productos están disponibles, cuáles se agotaron o cuáles tienen baja rotación.
+
+Problemas durante las ventas: Al no descontarse automáticamente, pueden vender productos que ya no están disponibles.
+
+Falta de trazabilidad: No existen registros organizados sobre qué se vendió, cuándo y en qué cantidad.
+
+Dificultad para tomar decisiones: Sin estadísticas sobre ventas o inventario, es difícil planear compras y prevenir pérdidas.
+
+En resumen, la ferretería no cuenta con un sistema centralizado que permita gestionar inventario y ventas de forma automática, precisa y accesible.
 - 2.2 Objetivo General
 - 2.3 Objetivos Específicos
 - 2.4 Requisitos Funcionales
